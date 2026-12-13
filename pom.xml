@@ -61,7 +61,7 @@
                         <id>default-cli</id>
                         <configuration>
                             <mainClass>
-                                com.lesdny.miniproyecto3bloquesmemoria/com.lesdny.miniproyecto3bloquesmemoria.HelloApplication
+                                com.lesdny.miniproyecto3bloquesmemoria.vista.BloquesApp
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
