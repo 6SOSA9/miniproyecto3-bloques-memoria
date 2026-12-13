@@ -34,6 +34,6 @@ Se serializa un objeto `PartidaGuardada` con el nivel, el símbolo de cada posic
 ## Resultado de las pruebas mínimas
 | Caso | Qué se probó | Resultado esperado | Resultado obtenido |
 |---|---|---|---|
-| P01 | Parejas, niveles, símbolos iguales/distintos, clic repetido, tercer clic en la pausa (12 pruebas JUnit) | Todas pasan | [Completar: ej. 12 pruebas, 0 fallos] |
-| P02 | Guardar entre intentos, cerrar, reabrir, continuar y completar | Se conservan nivel, símbolos, parejas e intentos | [Completar] |
-| P03 | Continuar sin archivo y con archivo inválido | Mensaje claro y se puede iniciar partida nueva | [Completar] |
+| P01 | Parejas, niveles, símbolos iguales/distintos, clic repetido, tercer clic en la pausa | Todas las pruebas pasan | `mvnw clean test`: Tests run: 12, Failures: 0, Errors: 0 |
+| P02 | Intermedio: 1 pareja, guardar, cerrar, reabrir, continuar y completar | Se conservan nivel, símbolos, parejas e intentos | Antes de cerrar: 3 intentos, 1 pareja. Tras continuar: 3 intentos, 1 pareja visible. Se completó con N intentos |
+| P03 | Continuar sin archivo y con archivo inválido | Mensaje claro y se puede iniciar partida nueva | Sin archivo: «No hay una partida guardada». Con «hola» en partida.dat: mensaje de error y «Nueva partida» funcionó |
