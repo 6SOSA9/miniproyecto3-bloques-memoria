@@ -64,3 +64,5 @@ build/
 hs_err_pid*
 replay_pid*
 >>>>>>> b4dcd1cb77917f61c3ffbea8d99993c0226f6305
+partida.dat
+partida.dat.tmp

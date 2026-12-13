@@ -1,4 +1,4 @@
-package com.lesdny.bloques.modelo;
+package com.lesdny.miniproyecto3bloquesmemoria.modelo;
 
 import java.util.*;
 
